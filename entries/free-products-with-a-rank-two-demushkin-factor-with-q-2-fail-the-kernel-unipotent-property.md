@@ -1,10 +1,10 @@
 ---
 title: Free products with a rank-two Demushkin factor with q = 2 fail the kernel unipotent property
 kind: theorem
-summary: 'If $D$ is a rank-two pro-$2$ Demushkin group with $q(D)=2$ and $H\ne1$ is any pro-$2$ group, $D*H$ fails the kernel $n$-unipotent property over $\mathbb F_2$ for all $n\ge12$; for $H=\mathbb Z_2$ a product of two commutators is a witness. Some of these groups are $G_K(2)$ with $\sqrt{-1}\notin K$.'
+summary: 'If $D$ is rank-two pro-$2$ Demushkin with $q(D)=2$ and $H\ne1$ is pro-$2$, $D*H$ fails the kernel $n$-unipotent property over $\mathbb F_2$ for all $n\ge12$; for $H=\mathbb Z_2$ a product of two commutators is a witness at $n=12$. Some of these groups are $G_K(2)$ with $\sqrt{-1}\notin K$.'
 tags: [pro-p-groups, galois-groups, galois-cohomology]
 edges:
-  - {to: kernel-unipotent-conjecture, label: addresses, note: "New counterexamples at $p=2$: fields $K$ with $\\sqrt{-1}\\notin K$ and $G_K(2)\\cong D*F$ or $D*\\mathbb Z/2$, with $D$ rank-two Demushkin, $q(D)=2$, and $F$ free, failing the equality for every $n\\ge12$."}
+  - {to: kernel-unipotent-conjecture, label: addresses, note: "New counterexamples at $p=2$: fields $K$ with $\\sqrt{-1}\\notin K$ and $G_K(2)\\cong D*F$ or $D*\\mathbb Z/2$, with $D$ rank-two Demushkin, $q(D)=2$, and $F$ nontrivial free pro-$2$ of finite rank, failing the equality for every $n\\ge12$."}
   - {to: kernel-unipotent-conjecture-fails-for-zp2-free-product-zp, label: uses, note: "Step 1 (matrix identities, and that every $\\rho$ into $U_{m+1}$ kills the $(m+1)$th term), the computation of Step 3 with $y$ replaced by $y^2$, and the $p=2$ recipe of Step 6"}
   - {to: no-fixed-finite-field-detects-every-zassenhaus-degree-of-zp2-free-product-zp, label: uses, note: "only in part (b): the polynomial $\\Psi_q$ of Step B and its properties (B1) to (B3)"}
   - {to: classification-of-demushkin-groups, label: uses, note: "Serre's relation for rank two and $q=2$, recorded there, to reduce to the groups $D_f$"}
