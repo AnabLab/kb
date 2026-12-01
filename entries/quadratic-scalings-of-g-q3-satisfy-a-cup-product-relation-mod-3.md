@@ -1,7 +1,7 @@
 ---
 title: Automorphisms of G_Q_3 scale the lines of Q_9, Q_3(sqrt 3) and Q_3(sqrt -3) by factors with b_u b_r congruent to b_omega mod 3
 kind: theorem
-summary: 'Automorphisms of $G_{\mathbb{Q}_3}$ scale anti-invariant quotients of $G_K$ for $K = \mathbb{Q}_9, \mathbb{Q}_3(\sqrt3), \mathbb{Q}_3(\sqrt{-3})$ by $b_u, b_r, b_\omega$ with $b_ub_r \equiv b_\omega \pmod 3$, by a cup product over $\mathbb{Q}_3(\sqrt{-1},\sqrt3)$. Inner ones give all such triples.'
+summary: 'Automorphisms of $G_{\mathbb{Q}_3}$ scale anti-invariant quotients of $G_K$ for $K = \mathbb{Q}_9, \mathbb{Q}_3(\sqrt3), \mathbb{Q}_3(\sqrt{-3})$ by $b_u, b_r, b_\omega$; a cup product over $\mathbb{Q}_9(\sqrt3)$ gives $b_ub_r \equiv b_\omega \pmod 3$. Inner ones realize all four residue triples.'
 tags: [local-fields, galois-groups, galois-cohomology]
 edges:
   - {to: local-tate-duality, label: uses, note: 'Perfectness of the cup product on $H^1(G_L, \mathbb{F}_3)$ when $\mu_3 \subseteq L$, $H^2(K, \mu_n) \cong \mathbb{Z}/n$, the duality between $H^2$ and $H^0$ of the Tate dual, and the Euler characteristic formula.'}
