@@ -1,0 +1,17 @@
+m=15 k=1 D=14 dim=15 predicted=15 reducedRank=15 [exact] targetDim=117 OK basis@0.0s done@0.0s
+m=15 k=2 D=13 dim=280 predicted=280 reducedRank=280 [exact] targetDim=1809 OK basis@0.0s done@0.0s
+m=15 k=3 D=12 dim=2061 predicted=2061 reducedRank=2061 [exact] targetDim=14445 OK basis@0.0s done@0.2s
+m=15 k=4 D=11 dim=7956 predicted=7956 reducedRank=7956 [sketch(seed=1,buckets=8020)] targetDim=65880 OK basis@0.2s done@2.6s
+m=15 k=5 D=10 dim=18475 predicted=18475 reducedRank=18475 [sketch(seed=1,buckets=18539)] targetDim=182007 OK basis@2.7s done@28.4s
+m=15 k=6 D=9 dim=27990 predicted=27990 reducedRank=27990 [sketch(seed=1,buckets=28054)] targetDim=319221 OK basis@28.7s done@120.3s
+m=15 k=7 D=8 dim=29070 predicted=29070 reducedRank=29070 [sketch(seed=1,buckets=29134)] targetDim=370090 OK basis@121.0s done@225.4s
+m=15 k=8 D=7 dim=21318 predicted=21318 reducedRank=21318 [sketch(seed=1,buckets=21382)] targetDim=292887 OK basis@225.9s done@269.1s
+m=15 k=9 D=6 dim=11214 predicted=11214 reducedRank=11214 [sketch(seed=1,buckets=11278)] targetDim=161745 OK basis@269.6s done@282.7s
+m=15 k=10 D=5 dim=4250 predicted=4250 reducedRank=4250 [sketch(seed=1,buckets=4314)] targetDim=62997 OK basis@282.8s done@284.9s
+m=15 k=11 D=4 dim=1150 predicted=1150 reducedRank=1150 [exact] targetDim=17262 OK basis@284.9s done@285.0s
+m=15 k=12 D=3 dim=216 predicted=216 reducedRank=216 [exact] targetDim=3263 OK basis@285.0s done@285.0s
+m=15 k=13 D=2 dim=27 predicted=27 reducedRank=27 [exact] targetDim=406 OK basis@285.0s done@285.0s
+m=15 k=14 D=1 dim=2 predicted=2 reducedRank=2 [exact] targetDim=30 OK basis@285.0s done@285.0s
+m=15 k=15 D=0 dim=0 predicted=0 reducedRank=0 [exact] targetDim=1 OK basis@285.0s done@285.0s
+totals by degree m: 3, 5, 5, 15, 24, 55, 120, 285, 640, 1524, 3600, 8665, 20880, 50820, 124024
+all tested blocks injective

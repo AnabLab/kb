@@ -1,0 +1,138 @@
+m=1 k=1 dim=1 rank 1 FULL
+m=2 k=1 dim=2 rank 2 FULL
+m=3 k=1 dim=3 rank 3 FULL
+m=4 k=1 dim=4 rank 4 FULL
+m=5 k=1 dim=5 rank 5 FULL
+m=6 k=1 dim=6 rank 6 FULL
+m=7 k=1 dim=7 rank 7 FULL
+m=8 k=1 dim=8 rank 8 FULL
+m=9 k=1 dim=9 rank 9 FULL
+m=10 k=1 dim=10 rank 10 FULL
+m=11 k=1 dim=11 rank 11 FULL
+m=12 k=1 dim=12 rank 12 FULL
+m=13 k=1 dim=13 rank 13 FULL
+m=14 k=1 dim=14 rank 14 FULL
+m=15 k=1 dim=15 rank 15 FULL
+m=16 k=1 dim=16 rank 16 FULL
+m=2 k=2 dim=1 rank 1 FULL
+m=3 k=2 dim=2 rank 2 FULL
+m=4 k=2 dim=6 rank 6 FULL
+m=5 k=2 dim=10 rank 10 FULL
+m=6 k=2 dim=19 rank 19 FULL
+m=7 k=2 dim=28 rank 28 FULL
+m=8 k=2 dim=44 rank 44 FULL
+m=9 k=2 dim=60 rank 60 FULL
+m=10 k=2 dim=85 rank 85 FULL
+m=11 k=2 dim=110 rank 110 FULL
+m=12 k=2 dim=146 rank 146 FULL
+m=13 k=2 dim=182 rank 182 FULL
+m=14 k=2 dim=231 rank 231 FULL
+m=15 k=2 dim=280 rank 280 FULL
+m=16 k=2 dim=344 rank 344 FULL
+m=3 k=3 dim=0 rank 0 FULL
+m=4 k=3 dim=2 rank 2 FULL
+m=5 k=3 dim=7 rank 7 FULL
+m=6 k=3 dim=18 rank 18 FULL
+m=7 k=3 dim=42 rank 42 FULL
+m=8 k=3 dim=84 rank 84 FULL
+m=9 k=3 dim=153 rank 153 FULL
+m=10 k=3 dim=264 rank 264 FULL
+m=11 k=3 dim=429 rank 429 FULL
+m=12 k=3 dim=666 rank 666 FULL
+m=13 k=3 dim=1001 rank 1001 FULL
+m=14 k=3 dim=1456 rank 1456 FULL
+m=15 k=3 dim=2061 rank 2061 FULL
+m=16 k=3 dim=2856 rank 2856 FULL
+m=4 k=4 dim=1 rank 1 FULL
+m=5 k=4 dim=2 rank 2 FULL
+m=6 k=4 dim=10 rank 10 FULL
+m=7 k=4 dim=30 rank 30 FULL
+m=8 k=4 dim=86 rank 86 FULL
+m=9 k=4 dim=198 rank 198 FULL
+m=10 k=4 dim=434 rank 434 FULL
+m=11 k=4 dim=858 rank 858 FULL
+m=12 k=4 dim=1619 rank 1619 FULL
+m=13 k=4 dim=2860 rank 2860 FULL
+m=14 k=4 dim=4876 written to exact-m14-k4.bin (41898 columns); run ./rank2 exact-m14-k4.bin
+m=15 k=4 dim=7956 written to exact-m15-k4.bin (65328 columns); run ./rank2 exact-m15-k4.bin
+m=16 k=4 dim=12620 written to exact-m16-k4.bin (98292 columns); run ./rank2 exact-m16-k4.bin
+m=5 k=5 dim=0 rank 0 FULL
+m=6 k=5 dim=2 rank 2 FULL
+m=7 k=5 dim=11 rank 11 FULL
+m=8 k=5 dim=44 rank 44 FULL
+m=9 k=5 dim=143 rank 143 FULL
+m=10 k=5 dim=400 rank 400 FULL
+m=11 k=5 dim=1001 rank 1001 FULL
+m=12 k=5 dim=2288 rank 2288 FULL
+m=13 k=5 dim=4862 written to exact-m13-k5.bin (50190 columns); run ./rank2 exact-m13-k5.bin
+m=14 k=5 dim=9724 written to exact-m14-k5.bin (98766 columns); run ./rank2 exact-m14-k5.bin
+m=15 k=5 dim=18475 written to exact-m15-k5.bin (181376 columns); run ./rank2 exact-m15-k5.bin
+m=16 k=5 dim=33592 written to exact-m16-k5.bin (315230 columns); run ./rank2 exact-m16-k5.bin
+m=6 k=6 dim=0 rank 0 FULL
+m=7 k=6 dim=2 rank 2 FULL
+m=8 k=6 dim=14 rank 14 FULL
+m=9 k=6 dim=60 rank 60 FULL
+m=10 k=6 dim=231 rank 231 FULL
+m=11 k=6 dim=728 rank 728 FULL
+m=12 k=6 dim=2070 rank 2070 FULL
+m=13 k=6 dim=5304 written to exact-m13-k6.bin (60704 columns); run ./rank2 exact-m13-k6.bin
+m=14 k=6 dim=12618 written to exact-m14-k6.bin (145404 columns); run ./rank2 exact-m14-k6.bin
+m=15 k=6 dim=27990 written to exact-m15-k6.bin (318338 columns); run ./rank2 exact-m15-k6.bin
+m=16 k=6 dim=58828 written to exact-m16-k6.bin (649964 columns); run ./rank2 exact-m16-k6.bin
+m=7 k=7 dim=0 rank 0 FULL
+m=8 k=7 dim=2 rank 2 FULL
+m=9 k=7 dim=15 rank 15 FULL
+m=10 k=7 dim=80 rank 80 FULL
+m=11 k=7 dim=340 rank 340 FULL
+m=12 k=7 dim=1224 rank 1224 FULL
+m=13 k=7 dim=3876 written to exact-m13-k7.bin (47426 columns); run ./rank2 exact-m13-k7.bin
+m=14 k=7 dim=11074 written to exact-m14-k7.bin (139632 columns); run ./rank2 exact-m14-k7.bin
+m=15 k=7 dim=29070 written to exact-m15-k7.bin (369478 columns); run ./rank2 exact-m15-k7.bin
+m=16 k=7 dim=71060 written to exact-m16-k7.bin (895562 columns); run ./rank2 exact-m16-k7.bin
+m=8 k=8 dim=1 rank 1 FULL
+m=9 k=8 dim=2 rank 2 FULL
+m=10 k=8 dim=18 rank 18 FULL
+m=11 k=8 dim=102 rank 102 FULL
+m=12 k=8 dim=490 rank 490 FULL
+m=13 k=8 dim=1938 rank 1938 FULL
+m=14 k=8 dim=6798 written to exact-m14-k8.bin (90474 columns); run ./rank2 exact-m14-k8.bin
+m=15 k=8 dim=21318 written to exact-m15-k8.bin (292228 columns); run ./rank2 exact-m15-k8.bin
+m=16 k=8 dim=61334 written to exact-m16-k8.bin (850220 columns); run ./rank2 exact-m16-k8.bin
+m=9 k=9 dim=0 rank 0 FULL
+m=10 k=9 dim=2 rank 2 FULL
+m=11 k=9 dim=19 rank 19 FULL
+m=12 k=9 dim=126 rank 126 FULL
+m=13 k=9 dim=665 rank 665 FULL
+m=14 k=9 dim=2926 rank 2926 FULL
+m=15 k=9 dim=11214 written to exact-m15-k9.bin (160968 columns); run ./rank2 exact-m15-k9.bin
+m=16 k=9 dim=38456 written to exact-m16-k9.bin (569954 columns); run ./rank2 exact-m16-k9.bin
+m=10 k=10 dim=0 rank 0 FULL
+m=11 k=10 dim=2 rank 2 FULL
+m=12 k=10 dim=22 rank 22 FULL
+m=13 k=10 dim=154 rank 154 FULL
+m=14 k=10 dim=891 rank 891 FULL
+m=15 k=10 dim=4250 written to exact-m15-k10.bin (62138 columns); run ./rank2 exact-m15-k10.bin
+m=16 k=10 dim=17732 written to exact-m16-k10.bin (273670 columns); run ./rank2 exact-m16-k10.bin
+m=11 k=11 dim=0 rank 0 FULL
+m=12 k=11 dim=2 rank 2 FULL
+m=13 k=11 dim=23 rank 23 FULL
+m=14 k=11 dim=184 rank 184 FULL
+m=15 k=11 dim=1150 rank 1150 FULL
+m=16 k=11 dim=5980 written to exact-m16-k11.bin (94652 columns); run ./rank2 exact-m16-k11.bin
+m=12 k=12 dim=0 rank 0 FULL
+m=13 k=12 dim=2 rank 2 FULL
+m=14 k=12 dim=26 rank 26 FULL
+m=15 k=12 dim=216 rank 216 FULL
+m=16 k=12 dim=1470 rank 1470 FULL
+m=13 k=13 dim=0 rank 0 FULL
+m=14 k=13 dim=2 rank 2 FULL
+m=15 k=13 dim=27 rank 27 FULL
+m=16 k=13 dim=252 rank 252 FULL
+m=14 k=14 dim=0 rank 0 FULL
+m=15 k=14 dim=2 rank 2 FULL
+m=16 k=14 dim=30 rank 30 FULL
+m=15 k=15 dim=0 rank 0 FULL
+m=16 k=15 dim=2 rank 2 FULL
+m=16 k=16 dim=1 rank 1 FULL
+dim V_m for m = 1..16 (k = 0 adds 2 when m is a power of 2): 3, 5, 5, 15, 24, 55, 120, 285, 640, 1524, 3600, 8665, 20880, 50820, 124024, 304575
+every block computed in JavaScript has full rank

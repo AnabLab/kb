@@ -1,0 +1,33 @@
+m=15 k=1 D=14 dim=15 predicted=15 reducedRank=15 [exact] targetDim=117 OK basis@0.0s done@0.0s
+m=16 k=1 D=15 dim=16 predicted=16 reducedRank=16 [exact] targetDim=126 OK basis@0.0s done@0.0s
+m=15 k=2 D=13 dim=280 predicted=280 reducedRank=280 [exact] targetDim=1809 OK basis@0.0s done@0.0s
+m=16 k=2 D=14 dim=344 predicted=344 reducedRank=344 [exact] targetDim=2133 OK basis@0.0s done@0.0s
+m=15 k=3 D=12 dim=2061 predicted=2061 reducedRank=2061 [exact] targetDim=14445 OK basis@0.0s done@0.2s
+m=16 k=3 D=13 dim=2856 predicted=2856 reducedRank=2856 [exact] targetDim=19008 OK basis@0.2s done@0.5s
+m=15 k=4 D=11 dim=7956 predicted=7956 reducedRank=-1 [dumped mat-m15-k4-D11-s1.bin] targetDim=65880 OK basis@0.5s done@1.0s
+m=16 k=4 D=12 dim=12620 predicted=12620 reducedRank=-1 [dumped mat-m16-k4-D12-s1.bin] targetDim=98685 OK basis@1.1s done@2.1s
+m=15 k=5 D=10 dim=18475 predicted=18475 reducedRank=-1 [dumped mat-m15-k5-D10-s1.bin] targetDim=182007 OK basis@2.2s done@4.1s
+m=16 k=5 D=11 dim=33592 predicted=33592 reducedRank=-1 [dumped mat-m16-k5-D11-s1.bin] targetDim=315900 OK basis@4.2s done@8.8s
+m=15 k=6 D=9 dim=27990 predicted=27990 reducedRank=-1 [dumped mat-m15-k6-D9-s1.bin] targetDim=319221 OK basis@9.1s done@13.0s
+m=16 k=6 D=10 dim=58828 predicted=58828 reducedRank=-1 [dumped mat-m16-k6-D10-s1.bin] targetDim=650916 OK basis@13.7s done@25.8s
+m=15 k=7 D=8 dim=29070 predicted=29070 reducedRank=-1 [dumped mat-m15-k7-D8-s1.bin] targetDim=370090 OK basis@26.4s done@31.2s
+m=16 k=7 D=9 dim=71060 predicted=71060 reducedRank=-1 [dumped mat-m16-k7-D9-s1.bin] targetDim=896184 OK basis@34.0s done@54.3s
+m=15 k=8 D=7 dim=21318 predicted=21318 reducedRank=-1 [dumped mat-m15-k8-D7-s1.bin] targetDim=292887 OK basis@55.0s done@58.6s
+m=16 k=8 D=8 dim=61334 predicted=61334 reducedRank=-1 [dumped mat-m16-k8-D8-s1.bin] targetDim=850725 OK basis@63.2s done@80.9s
+m=15 k=9 D=6 dim=11214 predicted=11214 reducedRank=-1 [dumped mat-m15-k9-D6-s1.bin] targetDim=161745 OK basis@81.2s done@82.9s
+m=16 k=9 D=7 dim=38456 predicted=38456 reducedRank=-1 [dumped mat-m16-k9-D7-s1.bin] targetDim=570150 OK basis@86.3s done@97.5s
+m=15 k=10 D=5 dim=4250 predicted=4250 reducedRank=-1 [dumped mat-m15-k10-D5-s1.bin] targetDim=62997 OK basis@97.6s done@98.1s
+m=16 k=10 D=6 dim=17732 predicted=17732 reducedRank=-1 [dumped mat-m16-k10-D6-s1.bin] targetDim=273801 OK basis@99.8s done@105.3s
+m=15 k=11 D=4 dim=1150 predicted=1150 reducedRank=1150 [exact] targetDim=17262 OK basis@105.4s done@105.5s
+m=16 k=11 D=5 dim=5980 predicted=5980 reducedRank=-1 [dumped mat-m16-k11-D5-s1.bin] targetDim=94680 OK basis@105.6s done@107.3s
+m=15 k=12 D=3 dim=216 predicted=216 reducedRank=216 [exact] targetDim=3263 OK basis@107.3s done@107.3s
+m=16 k=12 D=4 dim=1470 predicted=1470 reducedRank=1470 [exact] targetDim=23413 OK basis@107.4s done@107.9s
+m=15 k=13 D=2 dim=27 predicted=27 reducedRank=27 [exact] targetDim=406 OK basis@107.9s done@107.9s
+m=16 k=13 D=3 dim=252 predicted=252 reducedRank=252 [exact] targetDim=4046 OK basis@107.9s done@108.0s
+m=15 k=14 D=1 dim=2 predicted=2 reducedRank=2 [exact] targetDim=30 OK basis@108.0s done@108.0s
+m=16 k=14 D=2 dim=30 predicted=30 reducedRank=30 [exact] targetDim=465 OK basis@108.0s done@108.0s
+m=15 k=15 D=0 dim=0 predicted=0 reducedRank=0 [exact] targetDim=1 OK basis@108.0s done@108.0s
+m=16 k=15 D=1 dim=2 predicted=2 reducedRank=2 [exact] targetDim=32 OK basis@108.0s done@108.0s
+m=16 k=16 D=0 dim=1 predicted=1 reducedRank=1 [exact] targetDim=1 OK basis@108.0s done@108.0s
+totals by degree m: 3, 5, 5, 15, 24, 55, 120, 285, 640, 1524, 3600, 8665, 20880, 50820, 124024, 304575
+all tested blocks injective
